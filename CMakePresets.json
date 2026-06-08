@@ -1,0 +1,29 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "include": [
+    "/usr/share/preset.json"
+  ],
+  "configurePresets": [
+    {
+      "name": "default",
+      "inherits": [
+        "common"
+      ],
+      "generator": "Ninja",
+      "cacheVariables": {
+        "CONFIG_SOME_VAR": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build-default",
+      "configurePreset": "default"
+    }
+  ]
+}
